@@ -20,14 +20,12 @@ I have founded and run my own companies, so I build software with the business i
 
 ### Stack
 
-| | |
-|---|---|
-| Front-end | TypeScript, JavaScript, React, Next.js, HTML, CSS |
-| Back-end | Node.js, Python, PHP, REST APIs |
-| Data | PostgreSQL, Supabase, MySQL |
-| AI | LLM APIs, AI agents, RAG, MCP, prompt engineering |
-| Infrastructure | Linux, Docker, VPS, Git |
-| Design | Figma, design systems, prototyping |
+- **Front-end:** TypeScript, JavaScript, React, Next.js, HTML, CSS
+- **Back-end:** Node.js, Python, PHP, REST APIs
+- **Data:** PostgreSQL, Supabase, MySQL
+- **AI:** LLM APIs, AI agents, RAG, MCP, prompt engineering
+- **Infrastructure:** Linux, Docker, VPS, Git
+- **Design:** Figma, design systems, prototyping
 
 ### Links
 
